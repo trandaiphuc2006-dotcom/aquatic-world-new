@@ -2,96 +2,126 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Môi trường suối</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Môi trường suối</title>
 
-    <style>
-        body {
-            background-color: lightblue;
-            font-family: Arial, sans-serif;
-            text-align: center;
-            padding: 20px;
-            color: #125b83;
-        }
+<style>
+body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+    color: #125b83;
+}
+h1 { color: darkblue; }
 
-        h1 {
-            color: darkblue;
-        }
+.animal {
+    background-color: white;
+    max-width: 650px;
+    margin: 25px auto;
+    padding: 22px;
+    border-radius: 18px;
+    text-align: left;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+}
+img {
+    width: 220px;
+    height: 160px;
+    object-fit: contain;
+    display: block;
+    margin: 15px auto;
+}
+h2 { color: #087eaa; text-align: center; }
+p { line-height: 1.7; }
 
-        .animal {
-            background-color: white;
-            max-width: 550px;
-            margin: 20px auto;
-            padding: 20px;
-            border-radius: 20px;
-            text-align: left;
-        }
-
-        img {
-            width: 200px;
-            height: 150px;
-            object-fit: contain;
-            display: block;
-            margin: 10px auto;
-        }
-
-        p {
-            line-height: 1.6;
-        }
-
-        a {
-            color: darkblue;
-        }
-    </style>
+.back {
+    display: inline-block;
+    background: darkblue;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+footer { margin-top: 35px; color: darkblue; }
+</style>
 </head>
 
 <body>
 
-    <h1>MÔI TRƯỜNG SUỐI</h1>
-    <p>Khám phá các loài sinh vật sống trong môi trường nước ngọt.</p>
+<h1>💧 MÔI TRƯỜNG SUỐI 💧</h1>
+<p>Tìm hiểu các loài sinh vật và đặc điểm của môi trường nước ngọt.</p>
 
-    <div class="animal">
-        <h2>Cá rô phi</h2>
-        <img src="Images/tilapia.jpg" alt="Cá rô phi">
-        <p><b>Tên khoa học:</b> Oreochromis niloticus</p>
-        <p><b>Đặc điểm:</b> Thân dẹp, vảy cứng, thường có màu xám bạc.</p>
-        <p><b>Thức ăn:</b> Tảo, thực vật thủy sinh và sinh vật phù du.</p>
-    </div>
+<div class="animal">
+<h2>Cá rô phi</h2>
+<img src="Images/tilapia.jpg" alt="Cá rô phi">
 
-    <div class="animal">
-        <h2>Cá chép</h2>
-        <img src="Images/carp.jpg" alt="Cá chép">
-        <p><b>Tên khoa học:</b> Cyprinus carpio</p>
-        <p><b>Đặc điểm:</b> Có râu ngắn ở khóe miệng, thân phủ vảy lớn.</p>
-        <p><b>Thức ăn:</b> Rong, côn trùng và sinh vật nhỏ dưới nước.</p>
-    </div>
+<p><b>Tên khoa học:</b> Oreochromis niloticus</p>
+<p><b>Đặc điểm ngoại hình:</b> Cá rô phi có thân dẹp hai bên, vảy cứng, màu xám bạc và vây lưng kéo dài.</p>
+<p><b>Môi trường sống:</b> Sống chủ yếu trong nước ngọt như sông, hồ, ao và hồ chứa. Một số loài có thể chịu được nước lợ.</p>
+<p><b>Thức ăn:</b> Tảo, thực vật thủy sinh, sinh vật phù du và các mảnh vụn hữu cơ.</p>
+<p><b>Tập tính sinh sống:</b> Cá rô phi thường sống thành đàn. Một số loài có tập tính bảo vệ trứng và cá con trong miệng.</p>
+<p><b>Vai trò sinh thái:</b> Tham gia chuỗi thức ăn thủy sinh và góp phần sử dụng nguồn thức ăn từ tảo, thực vật trong môi trường nước.</p>
+<p><b>Sự thật thú vị:</b> Cá rô phi có khả năng thích nghi với nhiều điều kiện môi trường khác nhau.</p>
+</div>
 
-    <div class="animal">
-        <h2>Cá vàng</h2>
-        <img src="Images/goldfish.jpg" alt="Cá vàng">
-        <p><b>Tên khoa học:</b> Carassius auratus</p>
-        <p><b>Đặc điểm:</b> Có màu sắc nổi bật, thường được nuôi làm cảnh.</p>
-        <p><b>Thức ăn:</b> Thức ăn thủy sinh, tảo và sinh vật nhỏ.</p>
-    </div>
+<div class="animal">
+<h2>Cá chép</h2>
+<img src="Images/carp.jpg" alt="Cá chép">
 
-    <div class="animal">
-        <h2>Cá trê</h2>
-        <img src="Images/catre.jpg" alt="Cá trê">
-        <p><b>Tên khoa học:</b> Họ Clariidae</p>
-        <p><b>Đặc điểm:</b> Da trơn, có nhiều râu quanh miệng và khả năng chịu đựng môi trường thiếu oxy.</p>
-        <p><b>Thức ăn:</b> Côn trùng, giun và các động vật nhỏ.</p>
-    </div>
+<p><b>Tên khoa học:</b> Cyprinus carpio</p>
+<p><b>Đặc điểm ngoại hình:</b> Cá chép có thân hình thuôn dài, vảy lớn, miệng có hai đôi râu ngắn ở hai bên.</p>
+<p><b>Môi trường sống:</b> Thường sống ở sông, hồ, ao và những vùng nước ngọt có đáy bùn hoặc nhiều thực vật thủy sinh.</p>
+<p><b>Thức ăn:</b> Ăn động vật không xương sống nhỏ, ấu trùng côn trùng, thực vật và mùn bã hữu cơ.</p>
+<p><b>Tập tính sinh sống:</b> Cá chép thường kiếm ăn ở gần đáy nước, dùng miệng tìm kiếm thức ăn trong bùn.</p>
+<p><b>Vai trò sinh thái:</b> Là nguồn thức ăn cho các loài động vật lớn hơn và góp phần luân chuyển chất hữu cơ ở đáy ao, hồ.</p>
+<p><b>Sự thật thú vị:</b> Cá chép có khứu giác và vị giác khá phát triển, giúp chúng tìm kiếm thức ăn trong môi trường nước.</p>
+</div>
 
-    <div class="animal">
-        <h2>Cá rô</h2>
-        <img src="Images/caro.jpg" alt="Cá rô">
-        <p><b>Tên khoa học:</b> Anabas testudineus</p>
-        <p><b>Đặc điểm:</b> Có thân dẹp, vảy cứng và khả năng thích nghi với môi trường nước thiếu oxy.</p>
-        <p><b>Thức ăn:</b> Côn trùng, giáp xác nhỏ và sinh vật dưới nước.</p>
-    </div>
+<div class="animal">
+<h2>Cá vàng</h2>
+<img src="Images/goldfish.jpg" alt="Cá vàng">
 
-    <p><a href="index.html">Quay lại trang chủ</a></p>
+<p><b>Tên khoa học:</b> Carassius auratus</p>
+<p><b>Đặc điểm ngoại hình:</b> Cá vàng có nhiều màu sắc như vàng, cam, đỏ và trắng. Một số giống có đuôi dài hoặc thân hình tròn.</p>
+<p><b>Môi trường sống:</b> Có nguồn gốc từ nước ngọt và thường được nuôi trong hồ cá, ao và bể thủy sinh.</p>
+<p><b>Thức ăn:</b> Ăn tảo, thực vật thủy sinh, động vật phù du và thức ăn dạng viên.</p>
+<p><b>Tập tính sinh sống:</b> Cá vàng thường hoạt động vào ban ngày, bơi tìm thức ăn và có thể sống cùng những cá thể khác trong môi trường phù hợp.</p>
+<p><b>Vai trò sinh thái:</b> Trong môi trường tự nhiên, cá vàng tham gia chuỗi thức ăn thủy sinh. Chúng cũng được nuôi phổ biến làm cá cảnh.</p>
+<p><b>Sự thật thú vị:</b> Cá vàng có thể nhận biết và ghi nhớ một số tín hiệu liên quan đến việc cho ăn.</p>
+</div>
+
+<div class="animal">
+<h2>Cá trê</h2>
+<img src="Images/catre.jpg" alt="Cá trê">
+
+<p><b>Tên khoa học:</b> Họ Clariidae</p>
+<p><b>Đặc điểm ngoại hình:</b> Cá trê có thân dài, da trơn không có vảy, đầu dẹp và nhiều đôi râu quanh miệng.</p>
+<p><b>Môi trường sống:</b> Thường sống ở ao, hồ, sông và những vùng nước ngọt có đáy bùn, kể cả nơi có lượng oxy thấp.</p>
+<p><b>Thức ăn:</b> Ăn giun, côn trùng, động vật giáp xác nhỏ, cá nhỏ và các sinh vật dưới nước.</p>
+<p><b>Tập tính sinh sống:</b> Cá trê thường kiếm ăn gần đáy vào ban đêm. Một số loài có cơ quan hô hấp phụ giúp lấy oxy từ không khí.</p>
+<p><b>Vai trò sinh thái:</b> Góp phần kiểm soát số lượng các sinh vật nhỏ và là nguồn thức ăn cho những động vật lớn hơn.</p>
+<p><b>Sự thật thú vị:</b> Một số loài cá trê có thể tồn tại trong điều kiện nước thiếu oxy nhờ khả năng hô hấp phụ.</p>
+</div>
+
+<div class="animal">
+<h2>Cá rô</h2>
+<img src="Images/caro.jpg" alt="Cá rô đồng">
+
+<p><b>Tên khoa học:</b> Anabas testudineus</p>
+<p><b>Đặc điểm ngoại hình:</b> Cá rô có thân dẹp, vảy cứng, màu xanh nâu hoặc xám và vây lưng có nhiều gai.</p>
+<p><b>Môi trường sống:</b> Thường sống trong ao, hồ, ruộng lúa, kênh rạch và những vùng nước ngọt có nhiều thực vật.</p>
+<p><b>Thức ăn:</b> Ăn côn trùng, giáp xác nhỏ, động vật phù du và các sinh vật thủy sinh khác.</p>
+<p><b>Tập tính sinh sống:</b> Cá rô có khả năng thích nghi với môi trường nước thiếu oxy nhờ cơ quan hô hấp phụ.</p>
+<p><b>Vai trò sinh thái:</b> Là một mắt xích trong chuỗi thức ăn nước ngọt, góp phần kiểm soát các sinh vật nhỏ.</p>
+<p><b>Sự thật thú vị:</b> Cá rô có thể sử dụng cơ quan hô hấp phụ để lấy oxy trực tiếp từ không khí.</p>
+</div>
+
+<a class="back" href="index.html">← Quay lại trang chủ</a>
+
+<footer>
+<p>Công nghệ 12 | Dự án tìm hiểu môi trường nước</p>
+</footer>
 
 </body>
 </html>
